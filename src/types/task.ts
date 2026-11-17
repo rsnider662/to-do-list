@@ -1,4 +1,4 @@
-export type TaskStatus = 'В процессе...' | 'Готово'
+export type TaskStatus = 'in-process..' | 'done'
 
 export type Task = {
     id: string
