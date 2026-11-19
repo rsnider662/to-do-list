@@ -3,6 +3,7 @@ import { Header } from '../components/Header'
 import { TaskList } from '../components/TaskList'
 import { getTasksMock } from '../mocks/tasks'
 import type { Task } from '../types/task'
+import '../App.css'
 
 export function HomePage() {
     const [tasks, setTasks] = useState<Task[]>([])
@@ -16,19 +17,24 @@ export function HomePage() {
     }, [])
 
     useEffect(() => {
-        document.title = `Задачи: ${tasks.length}`
+        document.title = "`Задачи: ${tasks.length}`"
     }, [tasks.length])
 
     return (
-        <div>
+        <div className='content'>
             <Header />
             <main>
-                <h1></h1>
-                <p></p>
+                <div>
+                    <h1>Ваш to-do list</h1>
+                    <p>Здесь вы видите созданные вами задачи</p>
 
-                <button type='button'>Создать задачу</button>
+                    <button type='button'>Создать задачу</button>
+                </div>
 
-                {isLoading ? <p>Загрузка..</p> : <TaskList tasks={tasks} />}
+                <div>
+                    <h2>Недавние задачи:</h2>
+                    {isLoading ? <p>Загрузка..</p> : <TaskList tasks={tasks} />}
+                </div>
             </main>
         </div>
     )
