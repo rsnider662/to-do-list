@@ -6,12 +6,12 @@ type TaskCardProps = {
 
 export function TaskCard({ task }: TaskCardProps) {
     return (
-        <li>
-            <p><b>{task.title}</b></p>
+        <div className='task'>
+            <h3>{task.title}</h3>
             <p>{task.description}</p>
-            <p>Приоритет: {task.priority}</p>
-            <p>Срок: {task.dueDate}</p>
-            <p>Статус: {task.isActive ? 'Активна' : 'Завершена'}</p>
-        </li>
+            <p><b>Приоритет:</b> {task.priority}</p>
+            <p><b>Срок:</b> {task.dueDate}</p>
+            <p><b>Статус:</b> {task.isActive ? 'Активна' : 'Завершена'}</p>
+        </div>
     )
 }

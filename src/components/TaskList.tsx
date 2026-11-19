@@ -11,10 +11,12 @@ export function TaskList({ tasks }: TaskListProps) {
     }
 
     return (
-        <ul>
-            {tasks.map(task => (
-                <TaskCard key={task.id} task={task} />
-            ))}
-        </ul>
+        <div className='taskList'>
+            <div>
+                {tasks.map(task => (
+                    <TaskCard key={task.id} task={task} />
+                ))}
+            </div>
+        </div>
     )
 }
