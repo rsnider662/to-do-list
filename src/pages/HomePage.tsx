@@ -17,7 +17,7 @@ export function HomePage() {
     }, [])
 
     useEffect(() => {
-        document.title = "`Задачи: ${tasks.length}`"
+        document.title = `Задачи: ${tasks.length}`
     }, [tasks.length])
 
     return (
