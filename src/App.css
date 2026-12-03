@@ -16,12 +16,6 @@ header nav {
     margin-left: 20px;
 }
 
-nav a {
-    margin: 0 20px;
-    text-decoration: none;
-    color: inherit;
-}
-
 button {
     padding: 15px;
     border-radius: 30px;
@@ -33,4 +27,38 @@ button {
     padding: 10px 20px;
     border-radius: 30px;
     margin-bottom: 10px;
+}
+
+.link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.back {
+    font-size: 20px;
+}
+
+.navLink {
+    margin: 0 20px;
+    text-decoration: none;
+    color: inherit;
+}
+
+.navLink:active {
+    color: gray;
+}
+
+input, select {
+    padding: 5px;
+    border-radius: 30px;
+    margin: 5px 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    background-color:rgb(238, 238, 238);
+    padding: 10px 20px;
+    border-radius: 30px;
 }

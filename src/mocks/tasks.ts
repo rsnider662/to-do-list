@@ -1,6 +1,6 @@
 import type { Task } from '../types/task'
 
-const mockTasks: Task[] = [
+export const mockTasks: Task[] = [
     {
         id: '1',
         title: 'Подготовить mock-данные',
