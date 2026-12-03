@@ -6,7 +6,7 @@ export function Header() {
             <h2>To-do List</h2>
             <nav>
                 <NavLink to={'/'} className={"navLink"}>Главная</NavLink>
-                <NavLink to={'/tasks'} className={"navLink"}>Мои задачи</NavLink>
+                <NavLink to={'/tasks'} className={"navLink"}>Задачи</NavLink>
             </nav>
         </header>
     )
