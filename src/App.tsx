@@ -1,6 +1,6 @@
 import { Routes, Route } from 'react-router'
 import { HomePage } from './pages/HomePage'
-// import TasksPage from './pages/TasksPage'
+import TasksPage from './pages/TasksPage'
 import TaskPage from './pages/TaskPage'
 import CreateTaskPage from './pages/CreateTaskPage'
 import Layout from './components/Layout'
@@ -12,7 +12,7 @@ export default function App() {
       <Routes>
         <Route element={<Layout />}>
           <Route path='/' element={<HomePage />}></Route>
-          {/* <Route path='/tasks' element={<TasksPage />}></Route> */}
+          <Route path='/tasks' element={<TasksPage />}></Route>
           <Route path='/tasks/:id' element={<TaskPage />}></Route>
           <Route path='/create' element={<CreateTaskPage />}></Route>
           <Route path='*' element={<div>
