@@ -1,6 +1,6 @@
 import { Outlet } from "react-router";
-import { Header } from "./Header";
 import PageTitle from "./PageTitle";
+import { Header } from "./Header";
 
 export default function Layout() {
     return (
