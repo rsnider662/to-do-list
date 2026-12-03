@@ -15,7 +15,11 @@ export default function App() {
           {/* <Route path='/tasks' element={<TasksPage />}></Route> */}
           <Route path='/tasks/:id' element={<TaskPage />}></Route>
           <Route path='/create' element={<CreateTaskPage />}></Route>
-          <Route path='*' element={<div><h1>Страница не найдена</h1><Link to={'/'} className='link back'>Вернуться</Link></div>}></Route>
+          <Route path='*' element={<div>
+              <h1>Страница не найдена</h1>
+              <Link to={'/'} className='link back'>Вернуться на главную</Link>
+            </div>}>
+          </Route>
         </Route>
       </Routes>
     </main>
